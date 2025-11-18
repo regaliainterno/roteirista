@@ -1,0 +1,8 @@
+﻿customtkinter
+CTkMessagebox
+google-generativeai
+python-dotenv
+Pillow
+selenium
+webdriver-manager
+requests

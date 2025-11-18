@@ -1,0 +1,32 @@
+﻿# Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+env/
+venv/
+
+# IDEs
+.idea/
+*.iml
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.spec
+
+# Logs
+*.log
+
+# System
+Thumbs.db
+
+# Secrets and configs
+.env
+roteiros.db
+
+# Temporary directories
+repo_ref/
